@@ -1,0 +1,7 @@
+services:
+  horoscope-bot:
+    build: .
+    container_name: horoscope-bot
+    env_file:
+      - .env
+    restart: unless-stopped
